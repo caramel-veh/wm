@@ -1,4 +1,4 @@
-# mangowm
+# wm
 mangowm config with others
 
 credits
