@@ -3,4 +3,4 @@ mangowm config with others
 
 credits
 - joseanmartinez
-- gemini/me
+- gemini/opencode/me
