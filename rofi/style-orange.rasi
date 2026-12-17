@@ -1,10 +1,10 @@
 * {
-    bg-dark:        #18181b;   /* dark-9 */
-    bg-surface:     #27272a;   /* dark-8 */
-    bg-border:      #3f3f46;   /* dark-7 */
-    fg-muted:       #71717a;   /* dark-5 */
+    bg-dark:        rgba(24, 24, 27, 78%);    /* ~#18181b at 78% opacity */
+    bg-surface:     rgba(39, 39, 42, 65%);    /* ~#27272a at 65% opacity */
+    bg-border:      rgba(63, 63, 70, 85%);    /* ~#3f3f46 at 85% opacity */
+    fg-muted:       #71717a;
     fg-normal:      #ffffff;
-    accent:         #d87c36;   /* highlight */
+    accent:         #d87c36;
     urgent:         #e35149;
 
     background-color: transparent;
@@ -17,6 +17,7 @@
 window {
     width:            560px;
     background-color: @bg-dark;
+    transparency:     "real";
     border:           2px;
     border-color:     @bg-border;
     border-radius:    8px;
@@ -50,7 +51,7 @@ entry {
 
 /* Application List */
 listview {
-    lines:            7;
+    lines:            10;
     columns:          1;
     fixed-height:     true;
     scrollbar:        false;
