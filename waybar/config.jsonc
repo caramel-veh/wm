@@ -3,7 +3,7 @@
     "output": "eDP-1",
     "modules-left": ["mango/workspaces", "group/media"],
     "modules-center": ["clock"],
-    "modules-right": ["group/volume", "cpu", "memory", "bluetooth", "network", "battery"],
+    "modules-right": ["group/volume", "group/brightness", "custom/nightlight", "cpu", "memory", "bluetooth", "network", "battery"],
     "mango/window": {
         "max-length": 50
     },
@@ -83,6 +83,34 @@
             "pulseaudio",
             "pulseaudio/slider"
         ]
+    },
+    "backlight": {
+        "device": "amdgpu_bl1",
+        "format": "{percent}% {icon}",
+        "format-icons": ["󰃞", "󰃟", "󰃠"],
+        "scroll-step": 5,
+        "tooltip-format": "Brightness: {percent}%"
+    },
+    "backlight/slider": {
+        "min": 1,
+        "max": 100,
+        "orientation": "horizontal",
+        "device": "amdgpu_bl1"
+    },
+    "group/brightness": {
+        "orientation": "horizontal",
+        "modules": [
+            "backlight",
+            "backlight/slider"
+        ]
+    },
+    "custom/nightlight": {
+        "exec": "~/.config/waybar/custom_modules/nightlight/nightlight-status.sh",
+        "return-type": "json",
+        "interval": 5,
+        "signal": 8,
+        "on-click": "~/.config/waybar/custom_modules/nightlight/nightlight-toggle.sh && pkill -RTMIN+8 waybar",
+        "tooltip": true
     },
     "group/media": {
         "orientation": "horizontal",
