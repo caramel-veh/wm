@@ -42,8 +42,7 @@ window#waybar {
 #network,
 #cpu,
 #memory,
-#volume,
-#brightness,
+#custom-av,
 #custom-nightlight {
   border-radius: 6px;
   padding: 5px 8px;
@@ -61,69 +60,17 @@ window#waybar {
   color: #f9b978;
 }
 
+#custom-av.muted {
+  color: @dark-5;
+}
+
 #submap,
 #workspaces button.urgent {
   background: rgba(227, 81, 73, 1);
   color: black;
 }
 
-#pulseaudio-slider {
-  padding: 0px;
-  margin: 0px;
-  margin-left: 8px;
-}
 
-#pulseaudio-slider slider {
-  all: unset;
-  min-height: 0;
-  min-width: 0;
-  opacity: 0;
-  background-image: none;
-  border: none;
-  box-shadow: none;
-}
-
-#pulseaudio-slider trough {
-  min-height: 8px;
-  min-width: 75px;
-  border-radius: 5px;
-  background: @dark-7;
-}
-
-#pulseaudio-slider highlight {
-  min-width: 10px;
-  border-radius: 5px;
-  background: @highlight;
-}
-
-#backlight-slider {
-  padding: 0px;
-  margin: 0px;
-  margin-left: 8px;
-}
-
-#backlight-slider slider {
-  all: unset;
-  min-height: 0;
-  min-width: 0;
-  opacity: 0;
-  background-image: none;
-  border: none;
-  box-shadow: none;
-}
-
-#backlight-slider trough {
-  min-height: 8px;
-  min-width: 75px;
-  border-radius: 5px;
-  background: @dark-7;
-}
-
-#backlight-slider highlight {
-  min-width: 10px;
-  border-radius: 5px;
-  background: @highlight;
-}
 
 #media {
   color: #42ff9f;
