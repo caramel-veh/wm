@@ -5,4 +5,4 @@ credits
 - joseanmartinez
 - gemini/opencode/me
 
-something's are heavily vibe coded
+something's are heavily vibe coded sadly :(
