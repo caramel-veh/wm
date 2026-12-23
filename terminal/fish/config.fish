@@ -52,6 +52,9 @@ set -g fish_pager_color_selected_completion $white
 # Interactive Setup & Aliases
 # ------------------------------------------------------------------------------
 if status is-interactive
+    # Show fastfetch on new shells
+    fastfetch
+
     # Quick access to the tools referenced in your Waybar config
     alias bt='bluetui'
     alias wifi='nmtui'
