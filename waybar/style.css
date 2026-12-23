@@ -1,14 +1,12 @@
 @define-color highlight rgba(216, 124, 54, 1);
 @define-color dark-9 rgba(24, 24, 27, 1);
 @define-color dark-8 rgba(39, 39, 42, 1);
-@define-color dark-7 rgba(63, 63, 70, 1);
-@define-color dark-6 rgba(82, 82, 91, 1);
 @define-color dark-5 rgba(113, 113, 122, 1);
 
 * {
   /* `otf-font-awesome` is required to be installed for icons */
   font-family: JetBrainsMono Nerd Font Propo;
-  font-size: 12px;
+  font-size: 11px;
 }
 
 window#waybar {
@@ -17,8 +15,8 @@ window#waybar {
 }
 
 #workspaces button {
-  padding: 3px;
-  margin: 7px 0px 7px 7px;
+  padding: 0px 2px;
+  margin: 5px 0px 5px 8px;
   background: transparent;
   border-radius: 2px;
   border-bottom: 2px solid transparent;
@@ -36,7 +34,6 @@ window#waybar {
   font-weight: 700;
 }
 
-#submap,
 #battery,
 #bluetooth,
 #network,
@@ -45,13 +42,13 @@ window#waybar {
 #custom-av,
 #custom-nightlight {
   border-radius: 6px;
-  padding: 5px 8px;
+  padding: 1px 6px;
   background: @dark-8;
-  margin: 5px 10px 5px 0px;
+  margin: 5px 7px 5px 0px;
 }
 
 #clock {
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 700;
   padding: 0 10px;
 }
@@ -64,31 +61,9 @@ window#waybar {
   color: @dark-5;
 }
 
-#submap,
 #workspaces button.urgent {
   background: rgba(227, 81, 73, 1);
   color: black;
-}
-
-
-
-#media {
-  color: #42ff9f;
-  margin: 7px 0px 7px 80px;
-}
-
-#custom-media-animation {
-  font-size: 13px;
-  margin-right: 10px;
-}
-
-#custom-media-now-playing {
-  margin-right: 10px;
-}
-
-#custom-media-time {
-  color: @dark-5;
-  font-size: 14px;
 }
 
 tooltip {
