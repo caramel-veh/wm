@@ -1,12 +1,9 @@
 {
     "layer": "top",
     "output": "eDP-1",
-    "modules-left": ["mango/workspaces", "group/media"],
+    "modules-left": ["mango/workspaces"],
     "modules-center": ["clock"],
     "modules-right": ["custom/av", "custom/nightlight", "cpu", "memory", "bluetooth", "network", "battery"],
-    "mango/window": {
-        "max-length": 50
-    },
     "mango/workspaces": {
         "format": "{value}",
         "on-click": "activate"
@@ -64,7 +61,7 @@
                 "today": "<span color='#75f1fa'><b>{}</b></span>"
             }
         },
-        "on-click": "exec chromium --app=https://calendar.google.com"
+        "on-click": "exec firefox --new-window https://calendar.google.com"
     },
     "custom/av": {
         "exec": "~/.config/waybar/custom_modules/av/status.sh",
@@ -83,31 +80,5 @@
         "signal": 8,
         "on-click": "~/.config/waybar/custom_modules/nightlight/nightlight-toggle.sh && pkill -RTMIN+8 waybar",
         "tooltip": true
-    },
-    "group/media": {
-        "orientation": "horizontal",
-        "modules": [
-            "custom/media-animation",
-            "custom/media-now-playing",
-            "custom/media-time"
-        ]
-    },
-    "custom/media-now-playing": {
-        "exec": "~/.config/waybar/custom_modules/media/media-now-playing.sh",
-        "escape": true,
-        "tooltip": false,
-        "on-click": "playerctl play-pause",
-        "on-click-middle": "playerctl previous",
-        "on-click-right": "playerctl next"
-    },
-    "custom/media-animation": {
-        "exec": "~/.config/waybar/custom_modules/media/media-animation.sh",
-        "tooltip": false
-    },
-    "custom/media-time": {
-        "exec": "~/.config/waybar/custom_modules/media/media-time.sh",
-        "escape": true,
-        "interval": 1,
-        "tooltip": false
     }
 }
